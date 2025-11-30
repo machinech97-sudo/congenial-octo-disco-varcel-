@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Android Remote Management System Status</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #1e1e1e; /* Dark background as per spec */
+            color: #ffffff; /* White text as per spec */
+            text-align: center;
+        }
+        .status-box {
+            padding: 30px;
+            border-radius: 10px;
+            background-color: #2c2c2c; /* Card dark as per spec */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+        }
+        h1 {
+            color: #2ecc71; /* Online status green */
+        }
+        p {
+            color: #b0b0b0; /* Secondary text gray */
+        }
+        .api-link {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .api-link:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <div class="status-box">
+        <h1>Server is Running Successfully!</h1>
+        <p>Aapka Android Remote Management System ka backend server chal raha hai.</p>
+        <p>Yeh page sirf deployment check ke liye hai. Aapke saare API endpoints ready hain.</p>
+        <a href="/api/devices" class="api-link" target="_blank">Check API Endpoint: /api/devices</a>
+    </div>
+</body>
+</html>
